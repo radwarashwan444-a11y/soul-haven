@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+</selector>
+    <?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!-- Gradient background for Home Screen -->
+<gradient
+    android:startColor="#2FA9AB"
+    android:endColor="#63DAE0"
+    android:angle="90"/>
+</shape>
+    <?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!-- Gradient background for Home Screen -->
+<gradient
+    android:startColor="#4482A9"
+    android:endColor="#63CBE0"
+    android:angle="90"/>
+</shape>

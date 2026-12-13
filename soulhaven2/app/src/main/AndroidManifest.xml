@@ -1,0 +1,18 @@
+<application
+    ... >
+
+<activity android:name=".SplashActivity">
+<intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.LAUNCHER"/>
+</intent-filter>
+</activity>
+
+<activity android:name=".LoginActivity"/>
+<activity android:name=".RegisterActivity"/>
+<activity android:name=".HomeActivity"/>
+<activity android:name=".MoodActivity"/>
+<activity android:name=".WishlistActivity"/>
+<activity android:name=".CartActivity"/>
+<activity android:name=".CheckoutActivity"/>
+    </application>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+    <?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="@drawable/bg_wishlist"
+android:padding="25dp">
+
+<!-- Title -->
+<TextView
+    android:id="@+id/tvWishlistTitle"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Your Wishlist"
+    android:textSize="28sp"
+    android:textColor="#FFFFFF"
+    android:textStyle="bold"
+    android:layout_marginBottom="20dp"/>
+
+<!-- Optional: Email field to share wishlist -->
+<EditText
+    android:id="@+id/etShareEmail"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Enter Email to Share"
+    android:inputType="textEmailAddress"
+    android:padding="12dp"
+    android:background="#FFFFFF"
+    android:textColor="#000000"
+    android:textColorHint="#888888"
+    android:layout_marginBottom="15dp"/>
+
+<!-- Wishlist Items -->
+<ListView
+    android:id="@+id/listWishlist"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:divider="#FFFFFF"
+    android:dividerHeight="1dp"/>
+
+<!-- Go to Cart Button -->
+<Button
+    android:id="@+id/btnGoCart"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Go to Cart"
+    android:layout_marginTop="15dp"/>
+
+</LinearLayout>
